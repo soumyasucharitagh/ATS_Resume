@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS Score Predictor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ATS Score Predictor</h1>
+        <p>Upload your resume to predict the ATS score!</p>
+        <form id="resume-form" enctype="multipart/form-data">
+            <input type="file" id="resume-file" name="file" accept=".pdf,.docx" required>
+            <button type="submit">Predict ATS Score</button>
+        </form>
+        <div id="result">
+            <p><strong>Predicted ATS Score: </strong><span id="ats-score">-</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
